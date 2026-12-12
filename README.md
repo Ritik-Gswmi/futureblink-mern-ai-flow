@@ -4,8 +4,6 @@ A simple **MERN stack application** that demonstrates connecting multiple techno
 
 Users can type a prompt inside a **React Flow input node**, click **Run Flow**, and see the AI-generated response appear in the connected **Result node**. The prompt and response can optionally be **saved to MongoDB**.
 
-This project was built as part of the **FutureBlink Developer Task**.
-
 ---
 
 # 🚀 Live Demo
@@ -254,7 +252,3 @@ Backend → https://api.onrender.com
 ```
 
 ---
-
-# 📄 License
-
-This project was created for the **FutureBlink Developer Assignment**.
